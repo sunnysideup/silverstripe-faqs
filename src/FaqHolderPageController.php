@@ -3,7 +3,6 @@
 namespace Sunnysideup\Faqs;
 
 use Override;
-use SilverStripe\ORM\DataList;
 use PageController;
 use SilverStripe\View\Requirements;
 
@@ -16,14 +15,6 @@ use SilverStripe\View\Requirements;
  */
 class FaqHolderPageController extends PageController
 {
-    /**
-     * returns all underlying FaqOnePage pages...
-     * for use in templates.
-     *
-     * @return null|DataList
-     */
-    public function Entries() {}
-
     public function MyParentHolder()
     {
         $className = $this->dataRecord->getHolderPage();
