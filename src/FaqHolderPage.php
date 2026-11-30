@@ -146,7 +146,7 @@ class FaqHolderPage extends Page
      */
     public function setEntryName($name)
     {
-        $this->entryPage;
+        $this->entryPage = $name;
     }
 
     /**
@@ -156,6 +156,6 @@ class FaqHolderPage extends Page
      */
     public function getEntryName()
     {
-        return $this->entryPage;
+        return $this->entryPage = $name;
     }
 }
